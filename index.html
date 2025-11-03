@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifolio Robson Maciel</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+   <body>
+  <div class="wrap">
+    
+    <header>
+      <div class="branding">
+        <div class="avatar" aria-hidden="true">
+         
+          <img src="./img2.jpeg" alt="Foto de perfil">
+        </div>
+        <div class="brand-text">
+          <h1>Robson Maciel dos Santos</h1>
+          <p>Tecnico de Automação Industrial e Tecnico em Eletrotecnica</p>
+        </div>
+      </div>
+
+      <nav aria-label="Menu de navegação">
+        <a href="#sobre">Sobre</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#educacao">Educação</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        
+        <button id="toggleIcons" class="btn ghost" title="Alternar ícones">
+          <i class="fa-regular fa-face-smile fw-icon"></i>
+          <span class="label">Icones</span>
+        </button>
+        <a class="btn" href="#projetos">Ver Projetos</a>
+      </div>
+    </header>
+
+    
+    <main>
+      <section class="content">
+        
+        <article class="card" id="sobre" aria-labelledby="sobre-title">
+          <h2 class="section-title" id="sobre-title"><small>#1</small> Sobre Mim</h2>
+          <div class="about">
+            <div style="flex:1">
+              <p class="bio">
+                Olá, eu sou <strong>Robson Maciel </strong>, Estudante do curso Tecnico em Analise e Desenvolvimento de Sistemas, atuamente trabalho como eletricista, no setor de automação da LIGHT.
+              </p>
+              <p style="margin-top:12px" class="muted">
+                Objetivo: atuar como desenvolvedor front-end em equipes ágeis e projetos com foco em produto.
+              </p>
+            </div>
+
+            <div style="width:180px;display:flex;flex-direction:column;gap:10px">
+              <div style="background:var(--glass);padding:10px;border-radius:10px;text-align:center">
+                <div style="font-size:0.95rem;font-weight:700">Localização</div>
+                <div class="muted" style="font-weight:700">Rio de Janeiro, Rio de janeiro</div>
+              </div>
+              <div style="background:var(--glass);padding:10px;border-radius:10px;text-align:center">
+                <div style="font-size:0.95rem;font-weight:700">Disponibilidade</div>
+                <div class="muted" style="font-weight:700">Freelance / CLT</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        
+        <article class="card" id="habilidades" aria-labelledby="habilidades-title">
+          <h2 class="section-title" id="habilidades-title"><small>#2</small> Habilidades / Skills</h2>
+          <p class="muted" style="margin:0 0 12px 0">Lista de habilidades técnicas.</p>
+          <div class="skills" aria-hidden="false">
+           
+            <div class="skill"><i class="fa-brands fa-html5 fw-icon" aria-hidden="true"></i><span class="emoji">🟠</span> HTML5</div>
+            <div class="skill"><i class="fa-brands fa-css3-alt fw-icon" aria-hidden="true"></i><span class="emoji">🔵</span> CSS3</div>
+            <div class="skill"><i class="fa-brands fa-js fw-icon" aria-hidden="true"></i><span class="emoji">✨</span> JavaScript</div>
+            <div class="skill"><i class="fa-brands fa-git-alt fw-icon" aria-hidden="true"></i><span class="emoji">🔧</span> Git</div>
+          </div>
+        </article>
+
+        
+        <article class="card" id="educacao" aria-labelledby="educacao-title">
+          <h2 class="section-title" id="educacao-title"><small>#3</small> Educação & Cursos</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="dot" aria-hidden="true"></div>
+              <div>
+                <h4>Tecnico em Desenvolvimento de Sistemas - SENAI <span style="font-weight:600;color:var(--muted);font-size:0.85rem"> (2025-2026)</span></h4>
+                <p>Desenvolvimento de Sistemas.</p>
+              </div>
+            </div>
+            
+            
+            <div class="timeline-item">
+              <div class="dot" aria-hidden="true"></div>
+              <div>
+                <h4>Tecnico em Automação Industrial - CE3 Solucões Educacionais <span style="font-weight:600;color:var(--muted);font-size:0.85rem"> (2022-2023)</span></h4>
+                <p>Foco em programação de PLC.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="dot" aria-hidden="true"></div>
+              <div>
+                <h4>Tecnico em Eletrotecnica - Fucapi <span style="font-weight:600;color:var(--muted);font-size:0.85rem"> (2014)</span></h4>
+                <p>Componentização, hooks avançados e performance.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="dot" aria-hidden="true"></div>
+              <div>
+                <h4>Curso: Banco de Dados - IFRS <span style="font-weight:600;color:var(--muted);font-size:0.85rem"> (2025)</span></h4>
+    
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" id="projetos" aria-labelledby="projetos-title">
+          <h2 class="section-title" id="projetos-title"><small>#4</small> Projetos (Mockups)</h2>
+          
+
+          <div class="projects-grid">
+            <div class="project-card" role="article" aria-label="Projeto To-Do">
+              <img src="https://images.unsplash.com/photo-1503602642458-232111445657?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Imagem do projeto To-Do">
+              <h3>To-Do List (Mockup)</h3>
+              <p>Aplicativo para gerenciar tarefas com filtros, tags e persistência local.</p>
+              <div class="actions">
+                <button class="link-fake" aria-label="Ver projeto To-Do">Ver projeto</button>
+                <div class="muted">React • LocalStorage</div>
+              </div>
+            </div>
+
+            <div class="project-card" role="article" aria-label="Projeto Portfolio">
+              <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Imagem do projeto Portfolio">
+              <h3>Portfólio Pessoal</h3>
+              <p>Site responsivo com animações sutis e layout baseado em cards.</p>
+              <div class="actions">
+                <button class="link-fake">Ver projeto</button>
+                <div class="muted">HTML • CSS • JS</div>
+              </div>
+            </div>
+
+            
+            <div class="project-card" role="article" aria-label="Projeto API Mock">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Imagem do projeto API">
+              <h3>Projeto de gerenciamento de Manutenção (fictício)</h3>
+              <p>Servidor simples para gerenciamento de manutenção preventiva, corretiva e preditiva.</p>
+              <div class="actions">
+                <button class="link-fake">Ver projeto</button>
+                <div class="muted">Node • Express</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        
+        <footer class="card" style="text-align:left" id="contato">
+          <h2 class="section-title"><small>#5</small> Contato</h2>
+          <p class="muted">Abra um e-mail, conecte-se no LinkedIn ou veja meu GitHub.</p>
+          <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+            <a href="mailto:seuemail@exemplo.com" class="contacts" style="text-decoration:none;">
+              <span style="display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:10px;background:#fff;border:1px solid rgba(15,23,36,0.04)">
+                <i class="fa-regular fa-envelope fw-icon" aria-hidden="true"></i><span class="emoji">✉️</span>
+                <strong class="muted">Robonmmaciel25@gmail.com</strong>
+              </span>
+            </a>
+            <a href="https://www.linkedin.com/in/robson-maciel-11674b237?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="contacts" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin fw-icon" aria-hidden="true"></i><span class="emoji">🔗</span>
+              <strong class="muted">LinkedIn</strong>
+            </a>
+            <a href="https://github.com/robsonmmaciel25-cell" class="contacts" aria-label="GitHub">
+              <i class="fa-brands fa-github fw-icon" aria-hidden="true"></i><span class="emoji">🐙</span>
+              <strong class="muted">GitHub</strong>
+            </a>
+          </div>
+        </footer>
+      </section>
+
+      <aside>
+        <div class="card profile-medium" aria-hidden="false">
+          <div style="display:block;justify-content:center">
+            <div style="width:800px;height:800px;border-radius:18px;overflow:hidden;margin:auto;">
+              <img src="./img3.jpg" alt="Foto">
+            </div>
+          </div>
+          <div class="name">Robon Maciel Dos Santos</div>
+          <div class="role">Desenvolvedor de Sistemas</div>
+
+          <div style="margin-top:12px">
+            <div style="font-weight:700;color:var(--muted);font-size:0.9rem">Resumo</div>
+            <div class="muted" style="margin-top:6px;font-size:0.92rem">
+              Experiência em criar interfaces acessíveis com foco em performance e UX.
+            </div>
+          </div>
+
+          <div style="display:flex;justify-content:center;margin-top:12px">
+            <a class="btn ghost" href="https://login.gupy.io/candidates/curriculum" target="_blank" rel="noopener">Currículo</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 8px 0">Redes</h3>
+          <div class="contacts" style="justify-content:flex-start;">
+            <a href="https://www.linkedin.com/in/robson-maciel-11674b237?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin fw-icon" aria-hidden="true"></i><span class="emoji">🔗</span> LinkedIn
+            </a>
+            <a href="https://github.com/robsonmmaciel25-cell" aria-label="GitHub">
+              <i class="fa-brands fa-github fw-icon" aria-hidden="true"></i><span class="emoji">🐙</span> GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 8px 0">Skills — Progresso</h3>
+          <div style="display:grid;gap:10px">
+            <div><div style="font-weight:700">HTML</div><div style="height:8px;background:#eef2ff;border-radius:10px;margin-top:6px;overflow:hidden"><div style="width:50%;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2))"></div></div></div>
+            <div><div style="font-weight:700">CSS</div><div style="height:8px;background:#eef2ff;border-radius:10px;margin-top:6px;overflow:hidden"><div style="width:50%;height:100%;background:linear-gradient(90deg,#06b6d4,#0f62fe)"></div></div></div>
+            <div><div style="font-weight:700">JavaScript</div><div style="height:8px;background:#eef2ff;border-radius:10px;margin-top:6px;overflow:hidden"><div style="width:50%;height:100%;background:linear-gradient(90deg,#f59e0b,#f97316)"></div></div></div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div class="muted">Robson Maciel dos Santos</div>
+    </footer>
+  </div>
+  </body>
+</html>
